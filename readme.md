@@ -4,7 +4,7 @@
 ![Domain](https://img.shields.io/badge/Domain-EdTech_Growth_&_CRM-0078D4?style=for-the-badge)
 ![Framework](https://img.shields.io/badge/Framework-STAR_Case_Study-FF6F00?style=for-the-badge)
 
-> **Executive Summary (TL;DR):**  
+> **Executive Summary :**  
 > Analyzed the end-to-end student acquisition and trial-to-paid conversion funnel for an EdTech platform (**Codeyoung dataset**). By evaluating multi-channel lead performance across **Referral, Google Search, Facebook Ads, and Organic Social**, this project identifies critical pre-trial and post-trial drop-off bottlenecks and delivers data-backed CRM and budget reallocation strategies to lower Customer Acquisition Cost (CAC) and boost overall subscription conversion.
 
 ---
@@ -112,4 +112,4 @@ $$\text(and  more) $$
 **Somesh Kumar**  
  
 📍 Bengaluru, Karnataka, India  
-📧 someshkumar.data@email.com
+📧 someshkumar.data@gmail.com
